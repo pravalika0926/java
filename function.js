@@ -104,6 +104,18 @@
 //          return num % 2 === 0;
 //      };
 // console.log(iseven(4));
+function printName()
+{
+  console.log("PrintName")
+}
+printName();
+function greetUser(name)
+{
+  console.log("Hello " + name);
+  console.log("Hello " + name);
+}
+greetUser("Sindhura");
+greetUser();
 function performOperation(a,b,operation)
 {
     return operation(a,b)
@@ -155,3 +167,17 @@ function multiply(a,b)
     return count;
   }
   console.log(countVowels("javascript"));
+  function totalPrice(price,taxPercent=18)
+  {
+    return  price+(price*taxPercent/100);
+  }
+  console.log(totalPrice(100));
+  console.log(totalPrice(100,5));
+  function repeat(times,action)
+  {
+    for(i=1;i<=3;i++)
+    {
+      action();
+    }
+  }
+  repeat(3,() => console.log("Hi"));
